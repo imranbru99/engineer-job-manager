@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#0c1020"/>
+<rect x="0" y="0" width="280" height="900" rx="0" fill="#3f6212"/>
+<circle cx="48" cy="58" r="16" fill="#ffffff"/>
+<text x="76" y="64" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" text-anchor="start">Vividgate</text>
+<text x="32" y="98" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Kathmandu · Nepal</text>
+<rect x="20" y="128" width="240" height="40" rx="12" fill="#ffffff" fill-opacity="0.18"/>
+<text x="40" y="154" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="650" text-anchor="start">Matter</text>
+<text x="40" y="206" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Account</text>
+<text x="40" y="258" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Payer</text>
+<text x="40" y="310" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Role title</text>
+<text x="40" y="362" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Item</text>
+<text x="40" y="414" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Next step</text>
+<text x="320" y="64" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="32" font-weight="700" text-anchor="start">Engineer Job Manager</text>
+<text x="320" y="96" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Vividgate desk · NPR</text>
+<rect x="320" y="128" width="252" height="118" rx="18" fill="#171c2e"/>
+<text x="340" y="164" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="650" text-anchor="start">MATTERS OPEN</text>
+<text x="340" y="202" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="650" text-anchor="start">Rs67,572</text>
+<text x="340" y="226" fill="#3f6212" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">+4%</text>
+<rect x="588" y="128" width="252" height="118" rx="18" fill="#171c2e"/>
+<text x="608" y="164" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="650" text-anchor="start">UNBILLED TIME</text>
+<text x="608" y="202" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="650" text-anchor="start">66</text>
+<text x="608" y="226" fill="#3f6212" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">today</text>
+<rect x="856" y="128" width="252" height="118" rx="18" fill="#171c2e"/>
+<text x="876" y="164" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="650" text-anchor="start">CREW ON SHIFT</text>
+<text x="876" y="202" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="650" text-anchor="start">5</text>
+<text x="876" y="226" fill="#3f6212" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Kathmandu</text>
+<rect x="1124" y="128" width="252" height="118" rx="18" fill="#171c2e"/>
+<text x="1144" y="164" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="650" text-anchor="start">VAT 13%</text>
+<text x="1144" y="202" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="650" text-anchor="start">24%</text>
+<text x="1144" y="226" fill="#3f6212" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">NPR</text>
+<rect x="320" y="270" width="680" height="280" rx="20" fill="#171c2e"/>
+<text x="344" y="306" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">This week</text>
+<rect x="344.0" y="358.97872340425533" width="45.333333333333336" height="161.0212765957447" rx="6" fill="#829965"/>
+<rect x="397.3333333333333" y="415.70212765957444" width="45.333333333333336" height="104.29787234042554" rx="6" fill="#829965"/>
+<rect x="450.6666666666667" y="348.0" width="45.333333333333336" height="172.0" rx="6" fill="#829965"/>
+<rect x="504.0" y="404.7234042553191" width="45.333333333333336" height="115.27659574468086" rx="6" fill="#829965"/>
+<rect x="557.3333333333334" y="461.4468085106383" width="45.333333333333336" height="58.5531914893617" rx="6" fill="#829965"/>
+<rect x="610.6666666666667" y="393.74468085106383" width="45.333333333333336" height="126.25531914893617" rx="6" fill="#829965"/>
+<rect x="664.0" y="450.468085106383" width="45.333333333333336" height="69.53191489361701" rx="6" fill="#829965"/>
+<rect x="717.3333333333334" y="382.7659574468085" width="45.333333333333336" height="137.2340425531915" rx="6" fill="#829965"/>
+<rect x="770.6666666666667" y="439.48936170212767" width="45.333333333333336" height="80.51063829787235" rx="6" fill="#829965"/>
+<rect x="824.0" y="371.7872340425532" width="45.333333333333336" height="148.2127659574468" rx="6" fill="#829965"/>
+<rect x="877.3333333333334" y="428.51063829787233" width="45.333333333333336" height="91.48936170212765" rx="6" fill="#829965"/>
+<rect x="930.6666666666667" y="360.8085106382979" width="45.333333333333336" height="159.1914893617021" rx="6" fill="#3f6212"/>
+<rect x="1020" y="270" width="380" height="580" rx="20" fill="#171c2e"/>
+<text x="1044" y="310" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Matter</text>
+<rect x="1044" y="338" width="332" height="44" rx="10" fill="#171c2e"/>
+<circle cx="1066" cy="360" r="8" fill="#3f6212"/>
+<text x="1086" y="358" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Amina Ahmed</text>
+<text x="1086" y="374" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Active · Kathmandu</text>
+<text x="1358" y="365" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">Rs2,752</text>
+<rect x="1044" y="390" width="332" height="44" rx="10" fill="#171c2e"/>
+<circle cx="1066" cy="412" r="8" fill="#c9d3bd"/>
+<text x="1086" y="410" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Yusuf Chowdhury</text>
+<text x="1086" y="426" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Waiting · Kathmandu</text>
+<text x="1358" y="417" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">Rs2,776</text>
+<rect x="1044" y="442" width="332" height="44" rx="10" fill="#171c2e"/>
+<circle cx="1066" cy="464" r="8" fill="#c9d3bd"/>
+<text x="1086" y="462" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Noor Ahmed</text>
+<text x="1086" y="478" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Billed · Kathmandu</text>
+<text x="1358" y="469" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">Rs2,800</text>
+<rect x="1044" y="494" width="332" height="44" rx="10" fill="#171c2e"/>
+<circle cx="1066" cy="516" r="8" fill="#c9d3bd"/>
+<text x="1086" y="514" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Farid Chowdhury</text>
+<text x="1086" y="530" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Filed · Kathmandu</text>
+<text x="1358" y="521" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">Rs2,824</text>
+<rect x="320" y="570" width="680" height="280" rx="20" fill="#171c2e"/>
+<text x="344" y="610" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Payer</text>
+<text x="344" y="640" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Lamia Ahmed</text>
+<text x="640" y="640" fill="#3f6212" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="650" text-anchor="start">Active</text>
+<text x="970" y="640" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">Rs2,774</text>
+<text x="344" y="686" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Kabir Chowdhury</text>
+<text x="640" y="686" fill="#3f6212" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="650" text-anchor="start">Waiting</text>
+<text x="970" y="686" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">Rs2,798</text>
+<text x="344" y="732" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Nusrat Ahmed</text>
+<text x="640" y="732" fill="#3f6212" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="650" text-anchor="start">Billed</text>
+<text x="970" y="732" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">Rs2,822</text>
+<text x="344" y="778" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Tariq Chowdhury</text>
+<text x="640" y="778" fill="#3f6212" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="650" text-anchor="start">Filed</text>
+<text x="970" y="778" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">Rs2,846</text>
+</svg>
